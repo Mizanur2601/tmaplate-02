@@ -959,6 +959,7 @@ input,select,textarea{font-size:16px}
 .pm{grid-template-columns:minmax(0,1fr)}@media(min-width:900px){.pm{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 .pm>*,.gal,.gal-main{min-width:0;max-width:100%}
 .gal-main{width:100%}
+@media (hover:none),(pointer:coarse){.zoomable{transform:none!important}.pcard:hover,.spot-img:hover,.step:hover,.w-card:hover{transform:none}.duo figure:hover img,.spot-img:hover img{transform:none}}
 
 </style>
 </head>
@@ -2162,7 +2163,7 @@ window.BOOKMARKO_CONFIG = {
     }
   });
   /* image hover zoom */
-  document.addEventListener('mousemove', function (e) {
+  document.addEventListener('mousemove', function (e) { if (!window.matchMedia('(hover:hover) and (pointer:fine)').matches) return;
     var g = e.target.closest && e.target.closest('.gal-main'); if (!g) return;
     var z = $('.zoomable', g); if (!z) return; var r = g.getBoundingClientRect();
     z.style.transformOrigin = ((e.clientX - r.left) / r.width * 100) + '% ' + ((e.clientY - r.top) / r.height * 100) + '%'; z.style.transform = 'scale(1.7)';
