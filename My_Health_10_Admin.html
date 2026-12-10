@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>My Health 10 — অ্যাডমিন</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf8f4;--card:#fff;--ink:#2a231d;--mut:#7b6f64;--p:#ec6a1a;--p2:#c2490a;--ps:#f5eee5;--line:#ece3d8;--gr:#2e6b57;--sage:#e6f0ea;--red:#c0392b;--grad:linear-gradient(135deg,#f59a4a,#e8590c);--grad2:linear-gradient(135deg,#2f7a63,#1f4d3f)}
+@media(prefers-color-scheme:dark){:root{--bg:#17120e;--card:#241c16;--ink:#f6ede3;--mut:#c0b09f;--p:#ff8a3d;--p2:#ff7a24;--ps:#2f261e;--line:#3a2f26;--gr:#6fc3a5;--sage:#1f2e26;--red:#ff7b6b}}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+html{background:var(--bg);overflow-x:hidden}
+body{font-family:'Hind Siliguri',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:15px;min-height:100vh}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+a{color:var(--p2)}
+.btn{min-height:42px;padding:0 16px;border-radius:6px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;background:var(--grad);color:#fff}
+.btn.l{background:var(--ps);color:var(--p2)}
+.btn.g{background:var(--grad2);color:#fff}
+.btn:disabled{opacity:.6}
+.in{width:100%;min-height:44px;border:1.5px solid var(--line);border-radius:6px;padding:8px 12px;background:var(--card);font-size:16px}
+.in:focus{outline:0;border-color:var(--p)}
+/* login */
+.lg{min-height:100vh;display:grid;place-items:center;padding:20px}
+.lg form{width:min(380px,100%);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:26px 22px;display:grid;gap:12px;box-shadow:0 8px 24px rgba(60,40,20,.08)}
+.lg h1{font-size:22px;text-align:center}.lg h1 b{color:var(--p2)}
+.lg p{text-align:center;color:var(--mut);font-size:14px}
+.err{color:var(--red);font-size:14px;text-align:center;min-height:20px}
+/* app */
+header{position:sticky;top:0;z-index:20;background:var(--grad2);color:#fff}
+.hd{max-width:900px;margin:0 auto;padding:0 14px;height:54px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.hd b{font-size:18px}
+.hd button{color:#fff;font-weight:600;padding:8px 10px;border-radius:6px;background:rgba(255,255,255,.15)}
+.tabs{max-width:900px;margin:0 auto;display:flex;gap:6px;padding:10px 14px 0}
+.tabs button{flex:1;min-height:42px;border-radius:8px 8px 0 0;font-weight:700;background:var(--ps);color:var(--mut)}
+.tabs button.on{background:var(--card);color:var(--p2);box-shadow:inset 0 -3px 0 var(--p)}
+main{max-width:900px;margin:0 auto;padding:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px;text-align:center}
+.stats b{display:block;font-size:20px;color:var(--p2)}
+.stats span{font-size:12.5px;color:var(--mut)}
+.flt{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}
+.flt::-webkit-scrollbar{display:none}
+.flt button{flex:none;padding:6px 14px;border-radius:99px;background:var(--ps);color:var(--p2);font-weight:600;font-size:14px}
+.flt button.on{background:var(--grad);color:#fff}
+.oc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:10px;display:grid;gap:6px}
+.oc .t{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+.oc .id{font-weight:800}
+.oc small{color:var(--mut)}
+.oc ul{margin:0 0 0 18px;font-size:14px}
+.oc .tot{font-weight:800;color:var(--p2)}
+.oc .ac{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:4px}
+.oc select{min-height:38px;border:1.5px solid var(--line);border-radius:6px;padding:0 8px;background:var(--card)}
+.oc .btn{min-height:38px;font-size:14px;padding:0 12px}
+.bd{font-size:12.5px;font-weight:700;padding:2px 10px;border-radius:99px}
+.s-pending{background:#fff0d6;color:#8a5a00}.s-confirmed{background:#dfeeff;color:#16508f}.s-delivered{background:var(--sage);color:var(--gr)}.s-cancelled{background:#fde4e1;color:var(--red)}
+@media(prefers-color-scheme:dark){.s-pending{background:#3a2d12;color:#f3d9a0}.s-confirmed{background:#14283f;color:#9ec9ff}.s-cancelled{background:#3d1d19}}
+.empty{text-align:center;color:var(--mut);padding:40px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:12px}
+.box h3{font-size:16px;margin-bottom:8px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.two label{font-size:13.5px;color:var(--mut);display:block}
+.pr{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.pr:last-child{border:0}
+.pr .nm{flex:1;min-width:0}
+.pr .nm b{display:block;font-size:14.5px;line-height:1.3}
+.pr .nm small{color:var(--mut)}
+.pr .in{width:96px;text-align:right}
+.sw{position:relative;width:46px;height:26px;flex:none}
+.sw input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;z-index:1}
+.sw i{position:absolute;inset:0;border-radius:99px;background:var(--line);transition:.2s}
+.sw i::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:.2s}
+.sw input:checked+i{background:var(--gr)}
+.sw input:checked+i::after{left:23px}
+.pr.off .nm{opacity:.5}
+.save{position:sticky;bottom:0;padding:10px 0 14px;background:linear-gradient(transparent,var(--bg) 30%)}
+.save .btn{width:100%}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#1f4d3f;color:#fff;padding:10px 18px;border-radius:99px;z-index:99;display:none;font-weight:600;max-width:calc(100% - 24px);text-align:center}
+.toast.bad{background:#a93226}
+</style>
+</head>
+<body>
+
+<div class="lg" id="login">
+ <form id="lf">
+  <h1>My Health <b>10</b></h1>
+  <p>অ্যাডমিন লগইন</p>
+  <input class="in" id="em" type="email" autocomplete="username" placeholder="ইমেইল" required>
+  <input class="in" id="pw" type="password" autocomplete="current-password" placeholder="পাসওয়ার্ড" required>
+  <div class="err" id="le"></div>
+  <button class="btn" type="submit" id="lb">লগইন</button>
+ </form>
+</div>
+
+<div id="app" hidden>
+ <header><div class="hd"><b>My Health 10 অ্যাডমিন</b><div style="display:flex;gap:6px"><button id="rf">রিফ্রেশ</button><button id="lo">লগআউট</button></div></div></header>
+ <div class="tabs"><button class="on" data-t="o">অর্ডার</button><button data-t="p">পণ্য ও দাম</button></div>
+ <main>
+  <section id="tO">
+   <div class="stats"><div><b id="s1">০</b><span>আজকের অর্ডার</span></div><div><b id="s2">০</b><span>নতুন (বাকি)</span></div><div><b id="s3">৳০</b><span>ডেলিভারড বিক্রি</span></div></div>
+   <input class="in" id="sq" type="search" placeholder="নাম / ফোন / অর্ডার নম্বর খুঁজুন" style="margin-bottom:8px">
+   <div class="flt" id="fl"></div>
+   <div id="ol"></div>
+  </section>
+  <section id="tP" hidden>
+   <div class="box"><h3>ডেলিভারি চার্জ</h3><div class="two"><div><label>ঢাকার ভিতরে (৳)</label><input class="in" id="dd" type="number" inputmode="numeric" min="0"></div><div><label>ঢাকার বাইরে (৳)</label><input class="in" id="dt" type="number" inputmode="numeric" min="0"></div></div></div>
+   <div class="box"><h3>পণ্য — দাম ও চালু/বন্ধ</h3><div id="pl"></div></div>
+   <div class="save"><button class="btn g" id="sv">সেভ করুন</button></div>
+  </section>
+ </main>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ===== সেটআপ: Firebase এর তথ্য এখানে বসান (দোকানের ফাইলের DB_URL এর সাথে একই) ===== */
+var DB_URL="https://tamplate-45408-default-rtdb.asia-southeast1.firebasedatabase.app";    // যেমন: https://your-project-default-rtdb.firebaseio.com
+var API_KEY="AIzaSyASxEl2qIsvgqMF6mjUVseLjJELl9S8ol4";   // Firebase Project settings → Web API Key
+/* ============================================================== */
+var PRODUCTS=[{"id": "vitc", "br": "Nature’s Bounty", "n": "ভিটামিন সি ১০০০ মি.গ্রা.", "pk": "১০০ ক্যাপলেট"}, {"id": "zinc", "br": "Nature’s Bounty", "n": "জিংক ৫০ মি.গ্রা.", "pk": "৪০০ ট্যাবলেট"}, {"id": "d3nm", "br": "Nature Made", "n": "ভিটামিন ডি৩ ১০০০ IU", "pk": "১০০ ট্যাবলেট"}, {"id": "d3now", "br": "NOW", "n": "ভিটামিন ডি৩ ৫০,০০০ IU", "pk": "৫০ সফটজেল"}, {"id": "d3k2", "br": "Sports Research", "n": "প্ল্যান্ট-বেসড D3 + K2", "pk": "১৬০ ভেজি সফটজেল"}, {"id": "b12", "br": "Nature’s Bounty", "n": "ভিটামিন বি-১২ ১০০০ mcg", "pk": "১০০ কোটেড ট্যাবলেট"}, {"id": "mag", "br": "Nature’s Bounty", "n": "ম্যাগনেসিয়াম ৫০০ মি.গ্রা.", "pk": "১০০ কোটেড ট্যাবলেট"}, {"id": "magg", "br": "NOW", "n": "ম্যাগনেসিয়াম গ্লাইসিনেট", "pk": "১৮০ ট্যাবলেট"}, {"id": "iron", "br": "Nature’s Bounty", "n": "আয়রন ৬৫ মি.গ্রা.", "pk": "১০০ ট্যাবলেট"}, {"id": "omsr", "br": "Sports Research", "n": "ট্রিপল স্ট্রেংথ ওমেগা-৩ ফিশ অয়েল", "pk": "১৫০ সফটজেল"}, {"id": "fish", "br": "Nature’s Bounty", "n": "ফিশ অয়েল ১২০০ মি.গ্রা.", "pk": "২০০ সফটজেল"}, {"id": "omnow", "br": "NOW", "n": "ওমেগা-৩ ফিশ অয়েল", "pk": "১০০ সফটজেল"}, {"id": "cen", "br": "Centrum", "n": "সেন্ট্রাম অ্যাডাল্টস মাল্টিভিটামিন", "pk": "২০০ ট্যাবলেট"}, {"id": "oad", "br": "One A Day", "n": "ওয়ান-আ-ডে ওমেন’স ৫০+", "pk": "১০০ ট্যাবলেট"}, {"id": "cens", "br": "Centrum", "n": "সেন্ট্রাম সিলভার মেন ৫০+", "pk": "২০০ ট্যাবলেট"}, {"id": "col", "br": "NeoCell", "n": "মেরিন কোলাজেন পেপটাইডস + হায়ালুরনিক অ্যাসিড", "pk": "১২০ ক্যাপসুল"}, {"id": "gink", "br": "Nature’s Bounty", "n": "জিঙ্কগো বিলোবা ১২০ মি.গ্রা.", "pk": "১০০ ক্যাপসুল"}, {"id": "glut", "br": "NOW", "n": "গ্লুটাথায়োন ৫০০ মি.গ্রা.", "pk": "৬০ ভেজ ক্যাপসুল"}];
+var DEF_PRICE=100,DEF_DEL={dhaka:60,out:90};
+var STAT={pending:"নতুন",confirmed:"কনফার্ম",delivered:"ডেলিভারড",cancelled:"বাতিল"};
+var S={id:"",rt:"",exp:0,orders:[],cfg:{},flt:"all",q:""};
+var $=function(s){return document.querySelector(s)};
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function bn(n){n=String(Math.round(n));return n.replace(/\B(?=(\d{3})+(?!\d))/g,",").replace(/\d/g,function(d){return"০১২৩৪৫৬৭৮৯"[d]})}
+function tk(n){return"৳"+bn(n)}
+function toast(m,bad){var t=$("#toast");t.textContent=m;t.className="toast"+(bad?" bad":"");t.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(function(){t.style.display="none"},2400)}
+function base(){return DB_URL.replace(/\/$/,"")}
+function msg(e){var m=String(e&&e.message||e);
+ if(/INVALID_LOGIN|INVALID_PASSWORD|EMAIL_NOT_FOUND|INVALID_EMAIL/.test(m))return"ইমেইল বা পাসওয়ার্ড ভুল";
+ if(/TOO_MANY/.test(m))return"অনেকবার চেষ্টা হয়েছে, কিছুক্ষণ পর আবার দিন";
+ if(/Permission denied|403|401/.test(m))return"অনুমতি নেই — Firebase Rules ও অ্যাডমিন ইমেইল মিলিয়ে দেখুন";
+ if(/Failed to fetch|NetworkError/.test(m))return"ইন্টারনেট বা DB_URL সমস্যা";
+ return"সমস্যা: "+m}
+/* ---- auth (Firebase REST) ---- */
+function setTok(d){S.id=d.idToken||d.id_token;S.rt=d.refreshToken||d.refresh_token;S.exp=Date.now()+(+(d.expiresIn||d.expires_in)-60)*1000;try{localStorage.setItem("mh10_rt",S.rt)}catch(e){}}
+function jp(r){return r.json().then(function(d){if(d&&d.error)throw new Error(d.error.message||d.error);return d})}
+function signIn(e,p){return fetch("https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key="+API_KEY,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:e,password:p,returnSecureToken:true})}).then(jp).then(setTok)}
+function refresh(){return fetch("https://securetoken.googleapis.com/v1/token?key="+API_KEY,{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:"grant_type=refresh_token&refresh_token="+encodeURIComponent(S.rt)}).then(jp).then(setTok)}
+function token(){return Date.now()<S.exp?Promise.resolve(S.id):refresh().then(function(){return S.id})}
+function api(m,path,body,q){return token().then(function(t){return fetch(base()+path+".json?auth="+encodeURIComponent(t)+(q?"&"+q:""),{method:m,headers:{"Content-Type":"application/json"},body:body==null?undefined:JSON.stringify(body)})}).then(jp)}
+/* ---- screens ---- */
+function showApp(){$("#login").hidden=true;$("#app").hidden=false;loadAll()}
+function showLogin(m){$("#app").hidden=true;$("#login").hidden=false;$("#le").textContent=m||""}
+$("#lf").onsubmit=function(e){e.preventDefault();
+ if(!DB_URL||!API_KEY){$("#le").textContent="ফাইলের উপরে DB_URL ও API_KEY বসান";return}
+ var b=$("#lb");b.disabled=true;$("#le").textContent="";
+ signIn($("#em").value.trim(),$("#pw").value).then(showApp).catch(function(x){$("#le").textContent=msg(x)}).then(function(){b.disabled=false})};
+$("#lo").onclick=function(){S.id=S.rt="";S.exp=0;try{localStorage.removeItem("mh10_rt")}catch(e){}showLogin()};
+$("#rf").onclick=loadAll;
+[].forEach.call(document.querySelectorAll(".tabs button"),function(b){b.onclick=function(){
+ [].forEach.call(document.querySelectorAll(".tabs button"),function(x){x.classList.toggle("on",x===b)});
+ $("#tO").hidden=b.dataset.t!=="o";$("#tP").hidden=b.dataset.t!=="p"}});
+/* ---- load ---- */
+function loadAll(){loadOrders();loadCfg()}
+function loadOrders(){
+ api("GET","/landingOrders",null,"orderBy="+encodeURIComponent('"createdAt"')+"&limitToLast=300").then(function(d){
+  S.orders=Object.keys(d||{}).map(function(k){var o=d[k];o.key=k;return o}).filter(function(o){return o&&o.source==="supplements"}).sort(function(a,b){return(b.createdAt||0)-(a.createdAt||0)});
+  drawOrders()}).catch(function(x){toast(msg(x),1)})}
+function loadCfg(){api("GET","/supplementConfig").then(function(d){S.cfg=d||{};drawProducts()}).catch(function(x){toast(msg(x),1)})}
+/* ---- orders ---- */
+function drawOrders(){
+ var t0=new Date();t0.setHours(0,0,0,0);
+ $("#s1").textContent=bn(S.orders.filter(function(o){return o.createdAt>=t0.getTime()}).length);
+ $("#s2").textContent=bn(S.orders.filter(function(o){return(o.status||"pending")==="pending"}).length);
+ $("#s3").textContent=tk(S.orders.filter(function(o){return o.status==="delivered"}).reduce(function(s,o){return s+(+o.total||0)},0));
+ var f=[["all","সব"]].concat(Object.keys(STAT).map(function(k){return[k,STAT[k]]}));
+ $("#fl").innerHTML=f.map(function(x){return'<button data-f="'+x[0]+'" class="'+(S.flt===x[0]?"on":"")+'">'+x[1]+'</button>'}).join("");
+ var q=S.q.toLowerCase();
+ var L=S.orders.filter(function(o){return(S.flt==="all"||(o.status||"pending")===S.flt)&&(!q||((o.name||"")+(o.phone||"")+(o.orderId||o.key)).toLowerCase().indexOf(q)>-1)});
+ $("#ol").innerHTML=L.length?L.map(card).join(""):'<div class="empty">কোনো অর্ডার নেই</div>'}
+function card(o){var st=o.status||"pending",wa="https://wa.me/880"+String(o.phone||"").replace(/^0/,"");
+ var d=o.createdAt?new Date(o.createdAt).toLocaleString("bn-BD",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"}):"";
+ return'<div class="oc"><div class="t"><span class="id">'+esc(o.orderId||o.key)+'</span><span class="bd s-'+esc(st)+'">'+esc(STAT[st]||st)+'</span></div>'+
+ '<small>'+esc(d)+'</small><div><b>'+esc(o.name)+'</b> • <a href="tel:'+esc(o.phone)+'">'+esc(o.phone)+'</a></div><div>'+esc(o.address)+'</div>'+
+ '<ul>'+(o.items||[]).map(function(i){return"<li>"+esc(i.name)+" × "+bn(i.qty)+"</li>"}).join("")+'</ul>'+
+ '<div class="tot">'+tk(o.total)+' <small>(ডেলিভারি '+tk(o.delivery||0)+' সহ)</small></div>'+
+ '<div class="ac"><select data-k="'+esc(o.key)+'">'+Object.keys(STAT).map(function(k){return'<option value="'+k+'"'+(k===st?" selected":"")+'>'+STAT[k]+'</option>'}).join("")+'</select>'+
+ '<a class="btn l" href="tel:'+esc(o.phone)+'">কল</a><a class="btn g" target="_blank" rel="noopener" href="'+wa+'">হোয়াটসঅ্যাপ</a></div></div>'}
+$("#fl").onclick=function(e){var b=e.target.closest("[data-f]");if(!b)return;S.flt=b.dataset.f;drawOrders()};
+$("#sq").oninput=function(){S.q=this.value.trim();drawOrders()};
+$("#ol").onchange=function(e){var s=e.target.closest("select[data-k]");if(!s)return;
+ api("PATCH","/landingOrders/"+s.dataset.k,{status:s.value}).then(function(){
+  S.orders.forEach(function(o){if(o.key===s.dataset.k)o.status=s.value});drawOrders();toast("স্ট্যাটাস আপডেট হয়েছে")}).catch(function(x){toast(msg(x),1);loadOrders()})};
+/* ---- products ---- */
+function drawProducts(){var c=S.cfg,pr=c.prices||{},hd=c.hidden||{},dl=c.delivery||{};
+ $("#dd").value=dl.dhaka!=null?dl.dhaka:DEF_DEL.dhaka;$("#dt").value=dl.out!=null?dl.out:DEF_DEL.out;
+ $("#pl").innerHTML=PRODUCTS.map(function(p){return'<div class="pr'+(hd[p.id]?" off":"")+'" data-id="'+p.id+'"><div class="nm"><b>'+esc(p.n)+'</b><small>'+esc(p.br)+' • '+esc(p.pk)+'</small></div>'+
+  '<input class="in" type="number" inputmode="numeric" min="1" value="'+(pr[p.id]||DEF_PRICE)+'" aria-label="দাম"><label class="sw"><input type="checkbox"'+(hd[p.id]?"":" checked")+' aria-label="চালু"><i></i></label></div>'}).join("")}
+$("#pl").onchange=function(e){var r=e.target.closest(".pr");if(r&&e.target.type==="checkbox")r.classList.toggle("off",!e.target.checked)};
+$("#sv").onclick=function(){
+ var prices={},hidden={},bad=false;
+ [].forEach.call(document.querySelectorAll("#pl .pr"),function(r){var v=+r.querySelector('input[type=number]').value;if(!(v>0))bad=true;prices[r.dataset.id]=v;if(!r.querySelector('input[type=checkbox]').checked)hidden[r.dataset.id]=true});
+ var d1=+$("#dd").value,d2=+$("#dt").value;
+ if(bad||!(d1>=0)||!(d2>=0)||$("#dd").value===""||$("#dt").value===""){toast("সব দাম ও ডেলিভারি চার্জ সঠিকভাবে দিন",1);return}
+ var b=this;b.disabled=true;
+ var cfg={prices:prices,hidden:hidden,delivery:{dhaka:d1,out:d2},updatedAt:Date.now()};
+ api("PUT","/supplementConfig",cfg).then(function(){S.cfg=cfg;toast("সেভ হয়েছে — দোকানে এখনই দেখা যাবে")}).catch(function(x){toast(msg(x),1)}).then(function(){b.disabled=false})};
+/* ---- start ---- */
+(function(){var rt="";try{rt=localStorage.getItem("mh10_rt")||""}catch(e){}
+ if(rt&&DB_URL&&API_KEY){S.rt=rt;refresh().then(showApp).catch(function(){showLogin()})}else showLogin()})();
+</script>
+</body>
+</html>
