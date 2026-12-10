@@ -1,15 +1,14 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!doctype html>
 <html lang="bn">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>My Health 10 ভিটামিন ও সাপ্লিমেন্ট</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff7f3;--bg2:#fdeaf0;--card:#fff;--ink:#3b1f2c;--mut:#8b6e7a;--p:#d6457a;--p2:#b3305f;--ps:#fbe0ea;--gold:#c8963e;--sage:#e8f2ec;--line:#f3dce4;--sh:0 10px 30px rgba(179,48,95,.10);--grad:linear-gradient(135deg,#e8548a,#c23a73)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1b1018;--bg2:#27151f;--card:#2a1a24;--ink:#fbeaf1;--mut:#c4a3b1;--p:#f0699b;--p2:#e0558a;--ps:#43202f;--gold:#e3b765;--sage:#1f2e26;--line:#432733;--sh:0 10px 30px rgba(0,0,0,.45)}}
+:root{--bg:#fbf8f4;--bg2:#f3ede4;--card:#fff;--ink:#2a231d;--mut:#7b6f64;--p:#ec6a1a;--p2:#c2490a;--ps:#f5eee5;--gold:#b9892b;--sage:#e6f0ea;--line:#ece3d8;--sh:0 8px 24px rgba(60,40,20,.08);--grad:linear-gradient(135deg,#f59a4a,#e8590c);--gr:#2e6b57;--grad2:linear-gradient(135deg,#2f7a63,#1f4d3f)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#17120e;--bg2:#1f1812;--card:#241c16;--ink:#f6ede3;--mut:#c0b09f;--p:#ff8a3d;--p2:#ff7a24;--ps:#2f261e;--gold:#e3b765;--sage:#1f2e26;--line:#3a2f26;--sh:0 8px 24px rgba(0,0,0,.45);--gr:#6fc3a5}}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html{scroll-behavior:smooth;scroll-padding-top:118px}
 body{font-family:'Hind Siliguri',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px;overflow-x:hidden}
@@ -20,7 +19,7 @@ h1,h2,h3{font-family:'Noto Serif Bengali','Hind Siliguri',serif;line-height:1.4}
 #prog{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad);z-index:300}
 /* top */
 .top{position:sticky;top:0;z-index:50}
-.tick{background:var(--grad);color:#fff;overflow:hidden;white-space:nowrap;font-size:14px;padding:6px 0}
+.tick{background:var(--grad2);color:#fff;overflow:hidden;white-space:nowrap;font-size:14px;padding:6px 0}
 .tick div{display:inline-block;padding-left:100%;animation:mv 34s linear infinite}
 .tick span{margin-right:54px}
 @keyframes mv{to{transform:translateX(-100%)}}
@@ -43,20 +42,20 @@ nav.d a.on{color:var(--p);border-color:var(--p)}
 .chips a.on{background:var(--grad);color:#fff}
 @media(min-width:860px){nav.d{display:flex}.chips{display:none}}
 /* reveal */
-.js .rv{opacity:0;transform:translate3d(0,26px,0) scale(.985);filter:blur(1.5px);will-change:opacity,transform}
-.js .rv.vis{opacity:1;transform:none;filter:none;transition:opacity 1s cubic-bezier(.22,.61,.36,1),transform 1.1s cubic-bezier(.22,.61,.36,1),filter .9s ease-out;transition-delay:var(--d,0s)}
+.js .rv{opacity:0;transform:translate3d(0,12px,0);will-change:opacity,transform}
+.js .rv.vis{opacity:1;transform:none;transition:opacity .35s ease-out,transform .4s ease-out;transition-delay:var(--d,0s)}
 /* hero */
 .hero{position:relative;padding:18px 0 6px}
-.blob{position:absolute;border-radius:50%;filter:blur(40px);opacity:.55;z-index:-1;animation:fl 9s ease-in-out infinite alternate}
-.b1{width:220px;height:220px;background:#f6b6cc;top:-20px;left:-60px}
-.b2{width:200px;height:200px;background:#f4d9a3;top:120px;right:-60px;animation-delay:-4s}
+.blob{position:absolute;border-radius:50%;filter:blur(40px);opacity:.3;z-index:-1;animation:fl 9s ease-in-out infinite alternate}
+.b1{width:220px;height:220px;background:#ffc999;top:-20px;left:-60px}
+.b2{width:200px;height:200px;background:#cfe5da;top:120px;right:-60px;animation-delay:-4s}
 @keyframes fl{to{transform:translate(24px,30px) scale(1.12)}}
 .poster{width:100%;aspect-ratio:16/7;min-height:180px;border-radius:0;overflow:hidden;border:2px dashed var(--p);background:linear-gradient(135deg,var(--ps),var(--bg2));display:grid;place-items:center;text-align:center;color:var(--p2);font-weight:600;box-shadow:var(--sh)}
 .poster img{width:100%;height:100%;object-fit:cover}
-.poster.has{border:0}
+.poster{display:none}.poster.has{display:grid;border:0}
 .pills{display:flex;gap:10px;overflow-x:auto;padding:16px 0 4px;scrollbar-width:none}
 .pills::-webkit-scrollbar{display:none}
-.pills span{display:flex;align-items:center;gap:8px;flex:none;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:8px 16px;font-weight:600;font-size:14px;box-shadow:0 4px 12px rgba(179,48,95,.06)}
+.pills span{display:flex;align-items:center;gap:8px;flex:none;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:8px 16px;font-weight:600;font-size:14px;box-shadow:0 4px 12px rgba(194,73,10,.07)}
 @media(min-width:900px){.pills{justify-content:center}}
 section{padding:30px 0}
 .sh{text-align:center;margin-bottom:22px}
@@ -76,7 +75,7 @@ section{padding:30px 0}
 .slider .pc{flex:none;width:200px;scroll-snap-align:start}
 @media(min-width:760px){.slider .pc{width:250px}}
 /* grid */
-.search{width:100%;height:50px;border-radius:0;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:0 20px;font:inherit;font-size:16px;margin-bottom:16px;box-shadow:0 4px 14px rgba(179,48,95,.05)}
+.search{width:100%;height:50px;border-radius:0;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:0 20px;font:inherit;font-size:16px;margin-bottom:16px;box-shadow:0 4px 14px rgba(194,73,10,.06)}
 .search:focus{outline:0;border-color:var(--p)}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 @media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr);gap:20px}}
@@ -86,9 +85,9 @@ section{padding:30px 0}
 .pc .im{position:relative;aspect-ratio:4/5;margin:8px 8px 0;border-radius:0;overflow:hidden;background:linear-gradient(110deg,var(--ps) 30%,var(--bg2) 50%,var(--ps) 70%);background-size:200% 100%;animation:sk 1.4s linear infinite;cursor:pointer}
 .pc .im.ok{animation:none;background:#fff}
 @keyframes sk{to{background-position:-200% 0}}
-.pc .im img{width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity .8s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.pc .im img{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .25s ease-out,transform .5s ease-out}
 .pc .im.ok img{opacity:1;transform:none}
-.pc:hover .im.ok img{transform:scale(1.06)}
+.pc:hover .im.ok img{transform:scale(1.03)}
 .pc .tg{position:absolute;top:8px;left:8px;background:rgba(255,255,255,.92);color:var(--p2);font-size:12px;font-weight:700;padding:2px 10px;border-radius:99px;backdrop-filter:blur(4px)}
 .pc .bd{padding:10px 12px 14px;display:flex;flex-direction:column;gap:3px;flex:1}
 .pc .br{font-size:12px;color:var(--gold);font-weight:700;letter-spacing:.03em}
@@ -97,7 +96,7 @@ section{padding:30px 0}
 .btns{display:grid;gap:6px;margin-top:6px}
 .b{min-height:44px;border-radius:4px;font-weight:700;padding:0 14px;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;transition:transform .15s,filter .2s}
 .b:active{transform:scale(.97)}
-.b.o{background:var(--grad);color:#fff;box-shadow:0 6px 16px rgba(194,58,115,.3)}
+.b.o{background:var(--grad);color:#fff;box-shadow:0 6px 16px rgba(232,89,12,.3)}
 .b.g{background:var(--p);color:#fff}
 .b.l{background:var(--ps);color:var(--p2)}
 .b.w{background:#25a244;color:#fff}
@@ -105,7 +104,7 @@ section{padding:30px 0}
 /* why */
 .why{display:grid;gap:14px;grid-template-columns:1fr}
 @media(min-width:760px){.why{grid-template-columns:repeat(3,1fr)}}
-.why div{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--p);border-radius:0;padding:22px;text-align:center;box-shadow:var(--sh)}
+.why div{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gr);border-radius:0;padding:22px;text-align:center;box-shadow:var(--sh)}
 .why em{font-style:normal;font-size:34px;display:block;margin-bottom:4px}
 .why b{font-size:17px}
 .why p{color:var(--mut);font-size:14px}
@@ -113,16 +112,16 @@ section{padding:30px 0}
 .steps{display:grid;gap:12px;grid-template-columns:1fr}
 @media(min-width:760px){.steps{grid-template-columns:repeat(4,1fr)}}
 .st{background:var(--card);border:1px solid var(--line);border-radius:0;padding:16px;display:flex;gap:12px;align-items:flex-start}
-.st i{flex:none;width:38px;height:38px;border-radius:50%;background:var(--grad);color:#fff;font-style:normal;font-weight:800;display:grid;place-items:center}
+.st i{flex:none;width:38px;height:38px;border-radius:50%;background:var(--grad2);color:#fff;font-style:normal;font-weight:800;display:grid;place-items:center}
 .st b{display:block}
 .st span{color:var(--mut);font-size:14px}
-.note{background:linear-gradient(135deg,var(--ps),var(--bg2));border-radius:0;padding:22px;border:1px solid var(--line);border-left:5px solid var(--p)}
+.note{background:linear-gradient(135deg,var(--sage),var(--bg2));border-radius:0;padding:22px;border:1px solid var(--line);border-left:5px solid var(--gr)}
 .note h2{font-size:22px;margin-bottom:8px}
 .note li{margin:6px 0 6px 20px}
 details{background:var(--card);border:1px solid var(--line);border-radius:0;margin-bottom:10px}
 summary{padding:14px 18px;font-weight:700;cursor:pointer;min-height:44px}
 details p{padding:0 18px 14px;color:var(--mut)}
-footer{background:#3b1f2c;color:#e9cdd9;padding:32px 0 96px;margin-top:20px;border-radius:0}
+footer{background:var(--grad2);color:#dcebe3;padding:32px 0 96px;margin-top:20px;border-radius:0}
 footer a{color:#fff}
 footer .logo{color:#fff}
 .fl{display:flex;flex-direction:column;gap:6px;margin-top:10px}
@@ -131,7 +130,7 @@ footer .logo{color:#fff}
 .fab a{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;box-shadow:0 6px 16px rgba(0,0,0,.3)}
 .fab svg{width:26px;height:26px;fill:#fff}
 /* overlays */
-.ov{position:fixed;inset:0;background:rgba(40,10,25,.55);backdrop-filter:blur(3px);z-index:100;display:none}
+.ov{position:fixed;inset:0;background:rgba(40,20,5,.55);backdrop-filter:blur(3px);z-index:100;display:none}
 .ov.on{display:block}
 .drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--card);z-index:101;transform:translateX(100%);transition:transform .3s cubic-bezier(.2,.7,.2,1);display:flex;flex-direction:column}
 .drawer.on{transform:none}
@@ -174,13 +173,13 @@ label.f{display:block;font-weight:600;margin:12px 0 4px}
 .tot{font-weight:800;font-size:18px;border-top:1px dashed var(--line);margin-top:6px;padding-top:6px}
 .done{text-align:center;padding:24px 10px}
 .done h3{font-size:22px;color:var(--p2)}
-.toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%);background:#3b1f2c;color:#fff;padding:10px 18px;border-radius:99px;z-index:200;display:none;font-weight:600}
+.toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%);background:#1f4d3f;color:#fff;padding:10px 18px;border-radius:99px;z-index:200;display:none;font-weight:600}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none;filter:none}}
 .ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.pills .ic{color:var(--p)}
-.why em{width:64px;height:64px;margin:0 auto 10px;border-radius:50%;background:var(--ps);display:grid;place-items:center;color:var(--p2)}
+.pills .ic{color:var(--gr)}
+.why em{width:64px;height:64px;margin:0 auto 10px;border-radius:50%;background:var(--sage);display:grid;place-items:center;color:var(--gr)}
 .why em .ic{width:30px;height:30px}
-.okc{width:72px;height:72px;margin:0 auto 8px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center}
+.okc{width:72px;height:72px;margin:0 auto 8px;border-radius:50%;background:var(--grad2);color:#fff;display:grid;place-items:center}
 .okc .ic{width:38px;height:38px;stroke-width:2.6}
 .tick span::before{content:"◆";color:#ffd9a0;margin-right:12px;font-size:10px}
 .warn::before{content:"!";display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#c8963e;color:#fff;font-weight:800;margin-right:8px;font-size:13px}
@@ -189,13 +188,49 @@ label.f{display:block;font-weight:600;margin:12px 0 4px}
 @media(min-width:760px){.cats{grid-template-columns:repeat(6,1fr);gap:14px}}
 .cats button{position:relative;display:block!important;width:auto!important;aspect-ratio:3/4;overflow:hidden;border-radius:999px 999px 0 0;padding:0;color:#fff!important;text-align:center;transition:transform .35s,box-shadow .35s;box-shadow:var(--sh)}
 .cats button img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1);filter:saturate(1.05)}
-.cats button::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(59,31,44,0) 40%,rgba(59,31,44,.88));transition:.3s}
+.cats button::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,30,25,0) 40%,rgba(20,30,25,.82));transition:.3s}
 .cats button .lb{position:absolute;left:4px;right:4px;bottom:10px;z-index:2;font-weight:700;font-size:14px;line-height:1.25;text-shadow:0 1px 6px rgba(0,0,0,.5)}
 .cats button .lb small{display:block;font-weight:500;font-size:11px;opacity:.85}
 .cats button:hover img{transform:scale(1.1)}
 .cats button.on{outline:3px solid var(--gold);outline-offset:-3px;transform:translateY(-4px)}
-.cats button.on::after{background:linear-gradient(180deg,rgba(214,69,122,.1) 30%,rgba(179,48,95,.92))}
+.cats button.on::after{background:linear-gradient(180deg,rgba(47,122,99,.1) 30%,rgba(31,77,63,.92))}
 .slider .pc{scroll-snap-align:none}
+
+/* mobile fill fix */
+html{background:var(--bg);overflow-x:hidden;width:100%;max-width:100%}
+body{width:100%;max-width:100%;min-width:0;position:relative;overflow-x:hidden}
+@supports(overflow:clip){html,body{overflow-x:clip}}
+.hero{overflow:hidden}
+.drawer{visibility:hidden;transition:transform .3s cubic-bezier(.2,.7,.2,1),visibility .3s}
+.drawer.on{visibility:visible}
+.toast{max-width:calc(100% - 24px);text-align:center}
+.slider{margin:0 -16px;max-width:calc(100% + 32px)}
+.wrap{width:100%}
+
+/* compact product cards on mobile */
+@media(max-width:759px){
+ .grid{gap:10px}
+ .slider{gap:10px;padding:4px 16px 14px}
+ .slider .pc{width:150px}
+ .pc .im{aspect-ratio:1/1;margin:6px 6px 0}
+ .pc .tg{top:6px;left:6px;font-size:10px;padding:1px 8px}
+ .pc .bd{padding:8px 9px 10px;gap:2px}
+ .pc .br{font-size:10.5px}
+ .pc h3{font-size:13px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.7em}
+ .pc .pr{font-size:16px;padding-top:2px}
+ .btns{gap:5px;margin-top:4px}
+ .btns .b{min-height:36px;font-size:13px;padding:0 8px;gap:4px}
+ .btns .b .ic{width:15px;height:15px}
+ .btns .b.l{min-height:32px;font-size:12.5px}
+ .pc:hover{transform:none}
+ section{padding:22px 0}
+ .sh{margin-bottom:16px}
+ .sh h2{font-size:22px}
+ .search{height:44px;font-size:15px;margin-bottom:12px}
+ .cats{gap:8px!important}
+ .cats button .lb{font-size:12.5px;bottom:8px}
+ .cats button .lb small{font-size:10px}
+}
 </style>
 <script>document.documentElement.className="js"</script>
 </head>
@@ -204,7 +239,7 @@ label.f{display:block;font-weight:600;margin:12px 0 4px}
 <div class="top">
  <div class="tick"><div><span>সারা বাংলাদেশে হোম ডেলিভারি</span><span>ক্যাশ অন ডেলিভারি</span><span>অর্ডার ও পরামর্শ: ০১৯১১১১০৭৫৬</span><span>ভিটামিন, মিনারেল ও ওমেগা-৩ সাপ্লিমেন্ট</span></div></div>
  <header><div class="wrap hd">
-  <a class="logo" href="#top"><svg viewBox="0 0 32 32"><path d="M16 28S3 20 3 11.5A6.5 6.5 0 0 1 16 8a6.5 6.5 0 0 1 13 3.5C29 20 16 28 16 28Z" fill="#d6457a"/><path d="M5 15h7l2-4 3 8 2-4h8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>My Health <b>10</b></span></a>
+  <a class="logo" href="#top"><svg viewBox="0 0 32 32"><path d="M16 28S3 20 3 11.5A6.5 6.5 0 0 1 16 8a6.5 6.5 0 0 1 13 3.5C29 20 16 28 16 28Z" fill="#f26a1b"/><path d="M5 15h7l2-4 3 8 2-4h8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>My Health <b>10</b></span></a>
   <nav class="d"><a href="#top">হোম</a><a href="#best">বেস্টসেলার</a><a href="#products">সব পণ্য</a><a href="#how">অর্ডার পদ্ধতি</a><a href="#know">জেনে রাখুন</a><a href="#faq">প্রশ্নোত্তর</a></nav>
   <button class="cartbtn" id="cartOpen" aria-label="কার্ট"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg><i id="cc">0</i></button>
  </div>
@@ -216,7 +251,7 @@ label.f{display:block;font-weight:600;margin:12px 0 4px}
 <div class="wrap hero">
  <div class="blob b1"></div><div class="blob b2"></div>
  <!-- পোস্টার: poster.jpg নামে ছবি এই ফাইলের পাশে রাখুন, অথবা নিচের POSTER_URL এ লিংক দিন -->
- <div class="poster rv" id="poster"><span>পোস্টার এখানে বসবে</span></div>
+ <div class="poster rv" id="poster"></div>
  <div class="pills rv" style="--d:.1s"><span><svg class="ic" viewBox="0 0 24 24"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="2"/><circle cx="18.5" cy="18.5" r="2"/></svg>সারা দেশে ডেলিভারি</span><span><svg class="ic" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="1"/><circle cx="12" cy="12" r="3"/></svg>ক্যাশ অন ডেলিভারি</span><span><svg class="ic" viewBox="0 0 24 24"><rect x="2.500" y="8" width="19" height="8" rx="4" transform="rotate(-35 12 12)"/><path d="M9 15l6-6"/></svg>১৮টি সাপ্লিমেন্ট</span><span><svg class="ic" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.800 7L3 20.500l1.500-5.300A8 8 0 1 1 21 12Z"/></svg>হোয়াটসঅ্যাপে পরামর্শ</span><span>Nature’s Bounty</span><span>NOW</span><span>Sports Research</span><span>Centrum</span><span>One A Day</span><span>NeoCell</span><span>Nature Made</span></div>
 </div>
 
@@ -282,7 +317,7 @@ label.f{display:block;font-weight:600;margin:12px 0 4px}
 </div></footer>
 
 <div class="fab">
- <a href="tel:01911110756" style="background:#d6457a" aria-label="কল"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11 11 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1Z"/></svg></a>
+ <a href="tel:01911110756" style="background:#f26a1b" aria-label="কল"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11 11 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1Z"/></svg></a>
  <a href="https://wa.me/8801911110756" target="_blank" rel="noopener" style="background:#25a244" aria-label="হোয়াটসঅ্যাপ"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.800 14.200c-.25.700-1.400 1.300-1.900 1.350-.5.050-1.100.2-3.600-.8-3-1.200-4.900-4.300-5.050-4.500-.15-.2-1.200-1.600-1.200-3s.75-2.100 1-2.400c.25-.3.550-.35.750-.35h.55c.2 0 .4 0 .6.450.2.500.7 1.700.75 1.800.1.100.1.300 0 .45-.1.150-.15.300-.3.450l-.45.500c-.15.150-.3.300-.15.600.15.250.7 1.150 1.500 1.850 1 .9 1.900 1.200 2.150 1.300.3.150.45.100.6-.1.150-.2.700-.8.900-1.100.2-.3.400-.25.650-.15.250.1 1.600.75 1.900.9.250.15.450.2.500.3.050.1.050.6-.2 1.300Z"/></svg></a>
 </div>
 
@@ -314,7 +349,7 @@ var P=[
 {id:"b12",c:1,br:"Nature’s Bounty",n:"ভিটামিন বি-১২ ১০০০ mcg",pk:"১০০ কোটেড ট্যাবলেট",d:"ভিটামিন বি১২ খাবারকে শক্তিতে রূপান্তরের প্রক্রিয়ায়, স্নায়ুতন্ত্রের স্বাভাবিক কাজে এবং লোহিত রক্তকণিকা তৈরিতে ভূমিকা রাখে। নিরামিষভোজী বা বয়স্কদের ক্ষেত্রে এর চাহিদা বেশি থাকতে পারে।",l:["প্রতি ট্যাবলেটে ১০০০ mcg ভিটামিন বি১২","Energy Health সাপোর্ট"],w:"ঘাটতি সন্দেহ হলে আগে পরীক্ষা করে চিকিৎসকের পরামর্শ নিন।"},
 {id:"mag",c:2,br:"Nature’s Bounty",n:"ম্যাগনেসিয়াম ৫০০ মি.গ্রা.",pk:"১০০ কোটেড ট্যাবলেট",d:"ম্যাগনেসিয়াম পেশি ও স্নায়ুর স্বাভাবিক কাজ, হাড়ের স্বাস্থ্য এবং হৃদযন্ত্রের স্বাভাবিক ছন্দে ভূমিকা রাখে। এটি একটি উচ্চ মাত্রার পণ্য।",l:["প্রতি ট্যাবলেটে ৫০০ মি.গ্রা. ম্যাগনেসিয়াম","পেশি, হাড় ও হৃদযন্ত্র সাপোর্ট"],w:"উচ্চ মাত্রায় পেট খারাপ হতে পারে। কিডনির সমস্যা থাকলে অবশ্যই চিকিৎসকের পরামর্শ নিন।"},
 {id:"magg",c:2,br:"NOW",n:"ম্যাগনেসিয়াম গ্লাইসিনেট",pk:"১৮০ ট্যাবলেট",d:"ম্যাগনেসিয়াম গ্লাইসিনেট একটি সহজে শোষণযোগ্য রূপ, যা স্নায়ু, পেশি ও হাড়ের স্বাভাবিক কাজে সহায়তা করে এবং হৃদযন্ত্রের স্বাস্থ্যে ভূমিকা রাখে। ভেজিটেরিয়ান/ভেগান।",l:["Highly Absorbable Form","Nervous System Support","ভেজিটেরিয়ান / ভেগান"],w:"কিডনির সমস্যা থাকলে বা নিয়মিত ওষুধ খেলে চিকিৎসকের পরামর্শ নিন।"},
-{id:"iron",c:2,br:"Nature’s Bounty",n:"আয়রন ৬৫ মি.গ্রা.",pk:"১০০ ট্যাবলেট",d:"আয়রন (ফেরাস সালফেট ৩২৫ মি.গ্রা. থেকে ৬৫ মি.গ্রা. আয়রন) লোহিত রক্তকণিকা তৈরিতে সহায়তা করে। রক্তে আয়রনের ঘাটতি হলে চিকিৎসকের নির্দেশনায় এটি ব্যবহৃত হয়।",l:["প্রতি ট্যাবলেটে ৬৫ মি.গ্রা. আয়রন","Red Blood Cell Production সাপোর্ট"],w:"শিশুদের নাগালের বাইরে রাখুন; অতিরিক্ত আয়রন শিশুদের জন্য বিপজ্জনক। চিকিৎসকের পরামর্শ ছাড়া খাবেন না।"},
+{id:"iron",c:2,br:"Nature’s Bounty",n:"আয়রন ৬৫ মি.গ্রা.",pk:"১০০ ট্যাবলেট",d:"আয়রন (ফেরাস সালফেট ৩২৫ মি.গ্রা., যা থেকে ৬৫ মি.গ্রা. আয়রন পাওয়া যায়) লোহিত রক্তকণিকা তৈরিতে সহায়তা করে। রক্তে আয়রনের ঘাটতি হলে চিকিৎসকের নির্দেশনায় এটি ব্যবহৃত হয়।",l:["প্রতি ট্যাবলেটে ৬৫ মি.গ্রা. আয়রন","Red Blood Cell Production সাপোর্ট"],w:"শিশুদের নাগালের বাইরে রাখুন; অতিরিক্ত আয়রন শিশুদের জন্য বিপজ্জনক। চিকিৎসকের পরামর্শ ছাড়া খাবেন না।"},
 {id:"omsr",c:3,br:"Sports Research",n:"ট্রিপল স্ট্রেংথ ওমেগা-৩ ফিশ অয়েল",pk:"১৫০ সফটজেল",d:"উচ্চ ঘনত্বের ওমেগা-৩ (EPA ও DHA) ফিশ অয়েল, যা হৃদযন্ত্র, মস্তিষ্ক ও জয়েন্টের স্বাস্থ্যে সহায়তা করে। দিনে একটি সফটজেলের সহজ ফর্মুলা।",l:["১২৫০ mg ফিশ অয়েল / ১০৫৫ mg ওমেগা-৩","১ সফটজেল/দিন ফর্মুলা","Non-GMO"],w:"রক্ত পাতলা করার ওষুধ সেবন করলে বা সামুদ্রিক মাছে অ্যালার্জি থাকলে চিকিৎসকের পরামর্শ নিন।"},
 {id:"fish",c:3,br:"Nature’s Bounty",n:"ফিশ অয়েল ১২০০ মি.গ্রা.",pk:"২০০ সফটজেল",d:"প্রতি সফটজেলে ১২০০ মি.গ্রা. ফিশ অয়েল (৩৬০ মি.গ্রা. ওমেগা-৩)। ওমেগা-৩ হৃদযন্ত্রের স্বাস্থ্যে সহায়তা করে। র‍্যাপিড-রিলিজ সফটজেল।",l:["১২০০ mg ফিশ অয়েল","৩৬০ mg ওমেগা-৩","Heart Health সাপোর্ট"],w:"রক্ত পাতলা করার ওষুধ সেবন করলে বা মাছে অ্যালার্জি থাকলে চিকিৎসকের পরামর্শ নিন।"},
 {id:"omnow",c:3,br:"NOW",n:"ওমেগা-৩ ফিশ অয়েল",pk:"১০০ সফটজেল",d:"মলিকুলারলি ডিস্টিলড ওমেগা-৩ ফিশ অয়েল। প্রতি সফটজেলে ১০০০ mg ফিশ অয়েল, ১৮০ EPA ও ১২০ DHA — হৃদযন্ত্রের স্বাস্থ্যে সহায়তা করে।",l:["১০০০ mg ফিশ অয়েল","১৮০ EPA / ১২০ DHA","Cardiovascular Support"],w:"রক্ত পাতলা করার ওষুধ সেবন করলে বা মাছে অ্যালার্জি থাকলে চিকিৎসকের পরামর্শ নিন।"},
@@ -343,7 +378,7 @@ var CIMG=["vitc","d3nm","zinc","omsr","cens","col"];
 $("#cats").innerHTML=CATS.map(function(c,i){var n=i?P.filter(function(p){return p.c===i}).length:P.length;return'<button data-c="'+i+'" class="'+(i?'':'on')+'"><img alt="" src="'+IMGS[CIMG[i]]+'"><span class="lb">'+c+'<small>'+bn(n)+'টি পণ্য</small></span></button>'}).join("");
 $("#cats").onclick=function(e){var b=e.target.closest("button");if(!b)return;cat=+b.dataset.c;[].forEach.call($("#cats").children,function(x){x.classList.toggle("on",x===b)});render();document.getElementById("products").scrollIntoView({behavior:"smooth"})};
 $("#q").oninput=function(){query=this.value.trim().toLowerCase();render()};
-function card(p,i){return'<article class="pc rv" style="--d:'+((i%4)*.09).toFixed(2)+'s"><div class="im" data-d="'+p.id+'"><img loading="lazy" alt="'+esc(p.n)+'" src="'+IMGS[p.id]+'"><span class="tg">'+esc(p.pk)+'</span></div><div class="bd"><span class="br">'+esc(p.br)+'</span><h3>'+esc(p.n)+'</h3><div class="pr">'+tk(PRICE[p.id])+'</div><div class="btns"><button class="b o" data-a="'+p.id+'"><svg class="ic" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg> কার্টে যোগ</button><button class="b l" data-d="'+p.id+'">বিস্তারিত</button></div></div></article>'}
+function card(p,i){return'<article class="pc rv" style="--d:'+((i%4)*.04).toFixed(2)+'s"><div class="im" data-d="'+p.id+'"><img loading="lazy" alt="'+esc(p.n)+'" src="'+IMGS[p.id]+'"><span class="tg">'+esc(p.pk)+'</span></div><div class="bd"><span class="br">'+esc(p.br)+'</span><h3>'+esc(p.n)+'</h3><div class="pr">'+tk(PRICE[p.id])+'</div><div class="btns"><button class="b o" data-a="'+p.id+'"><svg class="ic" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg> কার্টে যোগ</button><button class="b l" data-d="'+p.id+'">বিস্তারিত</button></div></div></article>'}
 function render(){
  var list=P.filter(function(p){return(!cat||p.c===cat)&&(!query||(p.n+p.br+p.id+p.pk).toLowerCase().indexOf(query)>-1||(query==="জিংক"&&p.id==="zinc"))});
  $("#grid").innerHTML=list.map(card).join("");
@@ -371,7 +406,7 @@ function renderBest(){var h=BEST.map(function(id,i){return card(BY[id],i)}).join
 var IO=("IntersectionObserver" in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.intersectionRatio>=.12)e.target.classList.add("vis");else if(e.intersectionRatio===0)e.target.classList.remove("vis")})},{threshold:[0,.12],rootMargin:"0px 0px -4% 0px"}):null;
 function hook(root){
  [].forEach.call(root.querySelectorAll(".rv"),function(el){if(IO)IO.observe(el);else el.classList.add("vis")});
- [].forEach.call(root.querySelectorAll(".im img"),function(im){var f=function(){im.parentNode.classList.add("ok")};if(im.complete)requestAnimationFrame(function(){setTimeout(f,60)});else im.onload=f});
+ [].forEach.call(root.querySelectorAll(".im img"),function(im){var f=function(){im.parentNode.classList.add("ok")};if(im.complete)f();else im.onload=f});
 }
 var gridClick=function(e){var a=e.target.closest("[data-a]");if(a){add(a.dataset.a,1,true);return}var d=e.target.closest("[data-d]");if(d)openDetail(d.dataset.d)};$("#grid").onclick=gridClick;$("#slider").onclick=gridClick;
 /* overlays */
@@ -383,19 +418,19 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape")closeAll()})
 /* cart */
 function count(){return Object.keys(cart).reduce(function(s,k){return s+cart[k]},0)}
 function sub(){return Object.keys(cart).reduce(function(s,k){return s+cart[k]*PRICE[k]},0)}
-function add(id,n,open){cart[id]=(cart[id]||0)+n;if(cart[id]<=0)delete cart[id];save();upd();if(open){closeAll();show("#drawer")}}
-function upd(){$("#cc").textContent=bn(count());drawCart();var c=$("#cartOpen");c.classList.remove("bump");void c.offsetWidth;c.classList.add("bump")}
+function add(id,n,open){cart[id]=(cart[id]||0)+n;if(cart[id]<=0)delete cart[id];save();upd(1);if(open){closeAll();show("#drawer")}}
+function upd(b){$("#cc").textContent=bn(count());drawCart();if(!b)return;var c=$("#cartOpen");c.classList.remove("bump");void c.offsetWidth;c.classList.add("bump")}
 function drawCart(){
  var ks=Object.keys(cart);
  $("#dl").innerHTML=ks.length?ks.map(function(k){var p=BY[k];return'<div class="ci"><img src="'+IMGS[k]+'" alt=""><div><b>'+esc(p.n)+'</b><small>'+esc(p.pk)+'</small><div><span class="q"><button data-m="'+k+'" aria-label="কমান">−</button><span>'+bn(cart[k])+'</span><button data-p="'+k+'" aria-label="বাড়ান">+</button></span><button class="rm" data-r="'+k+'">মুছুন</button></div></div><b>'+tk(cart[k]*PRICE[k])+'</b></div>'}).join(""):'<p style="text-align:center;color:var(--mut);padding:40px 0">কার্ট খালি আছে</p>';
  $("#df").innerHTML=ks.length?'<div class="row"><span>সাবটোটাল</span><b>'+tk(sub())+'</b></div><button class="b l" data-close>+ আরও কিনুন</button><button class="b o" id="goCo">অর্ডার করুন</button>':'<button class="b l" data-close>পণ্য দেখুন</button>';
 }
-$("#dl").onclick=function(e){var t=e.target;if(t.dataset.m)add(t.dataset.m,-1);else if(t.dataset.p)add(t.dataset.p,1);else if(t.dataset.r){delete cart[t.dataset.r];save();upd()}};
+$("#dl").onclick=function(e){var t=e.target;if(t.dataset.m)add(t.dataset.m,-1);else if(t.dataset.p)add(t.dataset.p,1);else if(t.dataset.r){delete cart[t.dataset.r];save();upd(1)}};
 $("#df").onclick=function(e){if(e.target.id==="goCo")openCheckout()};
 $("#cartOpen").onclick=function(){show("#drawer")};
 /* detail */
 function openDetail(id){var p=BY[id],q=1;
- $("#detail").innerHTML='<div class="mh"><span>পণ্যের বিস্তারিত</span><button class="x" data-close>×</button></div><div class="mb"><div class="dg"><img src="'+IMGS[id]+'" alt="'+esc(p.n)+'"><div><small>'+esc(p.br)+' • '+esc(p.pk)+'</small><h3>'+esc(p.n)+'</h3><div style="font-size:22px;font-weight:800;color:var(--g)">'+tk(PRICE[id])+'</div><p style="margin-top:6px">'+esc(p.d)+'</p><ul>'+p.l.map(function(x){return"<li>"+esc(x)+"</li>"}).join("")+'</ul></div></div><div class="warn">'+esc(p.w)+'</div><div style="display:grid;gap:8px"><button class="b o" id="dAdd"><svg class="ic" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg> কার্টে যোগ করুন</button><a class="b w" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent("আমি "+p.n+" সম্পর্কে জানতে চাই")+'"><svg class="ic" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.800 7L3 20.500l1.500-5.300A8 8 0 1 1 21 12Z"/></svg> হোয়াটসঅ্যাপে জিজ্ঞাসা করুন</a></div></div>';
+ $("#detail").innerHTML='<div class="mh"><span>পণ্যের বিস্তারিত</span><button class="x" data-close>×</button></div><div class="mb"><div class="dg"><img src="'+IMGS[id]+'" alt="'+esc(p.n)+'"><div><small>'+esc(p.br)+' • '+esc(p.pk)+'</small><h3>'+esc(p.n)+'</h3><div style="font-size:22px;font-weight:800;color:var(--p2)">'+tk(PRICE[id])+'</div><p style="margin-top:6px">'+esc(p.d)+'</p><ul>'+p.l.map(function(x){return"<li>"+esc(x)+"</li>"}).join("")+'</ul></div></div><div class="warn">'+esc(p.w)+'</div><div style="display:grid;gap:8px"><button class="b o" id="dAdd"><svg class="ic" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg> কার্টে যোগ করুন</button><a class="b w" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent("আমি "+p.n+" সম্পর্কে জানতে চাই")+'"><svg class="ic" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.800 7L3 20.500l1.500-5.300A8 8 0 1 1 21 12Z"/></svg> হোয়াটসঅ্যাপে জিজ্ঞাসা করুন</a></div></div>';
  show("#detail");$("#dAdd").onclick=function(){add(id,1,true)}}
 /* checkout */
 var zone="dhaka";
@@ -437,5 +472,3 @@ render();renderBest();upd();spy();hook(document);
 </script>
 </body>
 </html>
-
-</body></html>
