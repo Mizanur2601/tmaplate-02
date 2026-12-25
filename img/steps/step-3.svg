@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+<ellipse cx="180" cy="312" rx="140" ry="12" fill="#e8efec"/>
+<path d="M52 140 148 104l96 36-96 38z" fill="#ffd089"/>
+<path d="M52 140l96 38v130L52 268z" fill="#f2a33c"/>
+<path d="M244 140l-96 38v130l96-40z" fill="#d98a24"/>
+<path d="M90 125l96 37v36l-22-9-4 16-14-18v-9L90 140z" fill="#fff3d6"/>
+<g transform="rotate(-12 250 225)"><rect x="180" y="190" width="140" height="76" rx="10" fill="#067048"/><rect x="180" y="180" width="140" height="76" rx="10" fill="#22a06b"/><rect x="192" y="192" width="116" height="52" rx="6" fill="none" stroke="#c9f2dc" stroke-width="4"/><circle cx="250" cy="218" r="19" fill="#c9f2dc"/><text x="250" y="228" font-family="Arial,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#067048">৳</text></g>
+<circle cx="270" cy="92" r="42" fill="#087a55"/><path d="M251 92l13 13 25-26" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
